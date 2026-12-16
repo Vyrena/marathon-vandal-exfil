@@ -1,0 +1,44 @@
+VANDAL EXFIL 3.3  /  WEAR OS
+
+This unofficial fan watch face was tested on a Galaxy Watch8. It needs
+Wear OS 5 or later. Install it on the watch itself. No phone app is needed.
+
+Windows setup
+
+1. Install Node.js LTS from https://nodejs.org/en/download
+2. Get Android SDK Platform-Tools from
+   https://developer.android.com/tools/releases/platform-tools
+   Unzip the folder and add the directory containing adb.exe to your PATH.
+   Open a new terminal and check that "node --version" and "adb version"
+   both work.
+3. Extract the entire Exfil-3.3-Installer.zip into a new folder. Keep the
+   APK, launcher and helper together.
+
+Install
+
+1. Connect the watch and PC to the same trusted Wi-Fi network.
+2. On Galaxy Watch, open Settings > About watch > Software information.
+   Tap Software version five times to enable Developer options.
+3. Turn on ADB debugging and Wireless debugging in Developer options.
+   Keep the watch awake during setup.
+4. Run Install-Exfil.cmd. If you previously paired this watch with this PC,
+   press Enter at the first prompt. Otherwise tap Pair new device on the
+   watch and enter the address, port and code from that pairing screen.
+5. Go back to the main Wireless debugging screen. Enter its IP address
+   and connection port as IP:PORT. This port usually differs from the
+   one used for pairing. Check the watch model and type Y to install.
+6. On the watch, press and hold the current face. Swipe to Add watch face,
+   open it and scroll down to Vandal Exfil. If it was already selected,
+   wake the watch to see the update.
+7. Turn off Wireless debugging and ADB debugging when finished.
+
+Prefer using adb directly? Follow the manual steps at
+https://github.com/Vyrena/marathon-vandal-exfil#manual-installation
+
+This updates only studio.dial.vandal.exfil. The time and battery level
+are live. The portrait appears in ambient mode when Always On Display is on.
+The face does not automatically follow the system Power saving switch.
+
+Free, unofficial fan project. Marathon and its characters belong to Bungie
+and their respective rights holders. Cinematic credits and notices are in
+the project README. See Font-licenses.txt for font credits.
